@@ -1,0 +1,11 @@
+data/
+models/
+__pycache__/
+.ipynb_checkpoints/
+*.pkl
+*.pyc
+.env
+venv/
+.venv/
+.DS_Store
+Thumbs.db
